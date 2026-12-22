@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 5vw;max-width:1370px;background:#101216;color:#faf7f1;font:16px/1.5 system-ui,sans-serif}
+header,.bar,article{display:flex;align-items:center;gap:12px}
+header{padding:24px 0;border-bottom:1px solid #373941;justify-content:space-between}
+strong{font-size:22px;letter-spacing:-1px}
+i,a,.cap,summary{color:#c1ed86;font-style:normal}
+a{font-size:14px}
+main{display:grid;grid-template-columns:32% 1fr;gap:6%;margin:44px 0}
+h1{font:normal clamp(38px,4vw,66px)/1.04 Georgia,serif;letter-spacing:-2px;margin:15px 0}
+.cap,label{font-size:12px;letter-spacing:1.5px;font-weight:bold}
+p,small,footer{color:#b7bbc3}
+button,select,input{font:inherit;color:inherit;border:1px solid #41454d;background:#1e2128;padding:10px 12px;border-radius:9px;font-size:14px}
+button,select,summary{cursor:pointer}
+button:hover,select:hover{border-color:#c1ed86}
+#demo{color:#121510;background:#c1ed86;font-weight:650}
+#picks{margin:20px 0}#picks button{color:#d3f6ae;margin:3px 4px 3px 0}
+input{width:100%;margin:8px 0}
+#options button{display:block;background:none;text-align:left;border-color:transparent;width:100%;padding:7px}
+#options button:hover{background:#262c33}
+h2{flex:1;margin:0;font-size:24px;letter-spacing:-1px}
+.bar{flex-wrap:wrap}
+article{border-top:1px solid #34373f;padding:16px 0}
+article div{flex:1}article b,small{display:block}article span{color:#c1ed86;font:22px Georgia}
+summary{font-size:14px}details{margin:6px 0}details p,#status{font-size:14px}
+footer{font-size:13px;padding:22px 0}
+@media(max-width:800px){main{display:block;margin:22px 0}aside{margin-bottom:28px}h2{flex-basis:100%}article{gap:8px}article button{padding:8px}}

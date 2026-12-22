@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RecSys AI · Movie discovery</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><header><strong><i>▶</i> RecSys AI</strong><a href="MOVIELENS.txt">Dataset credits</a></header>
+<main><aside>
+<p class="cap">MOVIE DISCOVERY</p><h1>What should you watch next?</h1>
+<p>Choose up to ten favorites. Five picks give you the same setup we used in testing.</p>
+<button id="demo">Try a sci-fi profile</button> <button id="clear">Reset</button>
+<div id="picks"></div>
+<label for="find">Add a favorite</label>
+<input id="find" type="search" placeholder="Search 9,742 films" autocomplete="off">
+<div id="options"></div></aside>
+<section><div class="bar"><h2 id="heading">Top picks</h2>
+<select id="mode" aria-label="Ranking method"><option value="hybrid">Hybrid model</option><option value="ease">Collaborative</option><option value="similar">Genres only</option><option value="popular">Popularity</option></select>
+<select id="genre" aria-label="Genre"><option value="">All genres</option></select></div>
+<p id="status" role="status">Loading catalog…</p>
+<div id="results"></div></section></main>
+<details><summary>How well does it rank films?</summary><p id="benchmark"></p>
+<p>Five favorites were revealed for each of 95 held-out profiles. NDCG@10 rewards placing other liked films early. The live model uses the full snapshot. Scores show relative ranking signals and cannot predict a star rating.</p></details>
+<footer>Research demo · MovieLens latest-small, GroupLens · 2018 snapshot · <a href="https://doi.org/10.1145/2827872">Harper &amp; Konstan</a></footer>
+<script src="model.js"></script><script src="app.js"></script></body></html>
